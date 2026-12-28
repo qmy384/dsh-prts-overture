@@ -2,10 +2,10 @@ PRTS Startup — Non-Commercial Fan Project License
 Copyright (c) 2026 PRTS Startup contributors
 
 Permission is hereby granted, free of charge, to anyone other than an Excluded
-Party (see Section 6) obtaining a copy
-of the original source code, build scripts, and documentation in this
-repository, to use, copy, modify, merge, publish, distribute, and sublicense
-them for NON-COMMERCIAL purposes only, subject to the following conditions:
+Party (see Section 6) obtaining a copy of the original source code, build scripts,
+and documentation in this repository, to use, copy, modify, merge,
+publish, distribute, and sublicense them for NON-COMMERCIAL purposes only,
+subject to the following conditions:
 
 1. The above copyright notice and this permission notice shall be included in
    all copies or substantial portions of the source code and documentation.
@@ -26,26 +26,92 @@ them for NON-COMMERCIAL purposes only, subject to the following conditions:
    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
    DEALINGS IN THE SOFTWARE.
 
-6. NO CLAUDE — Anthropic exclusion
-   No rights in the original material covered by this license are granted
-   to an Excluded Party. Excluded Parties are Anthropic, PBC, its successors
-   and assigns, entities controlling, controlled by or under common control
-   with it, and anyone acting on their behalf or at their direction. This
-   exclusion extends to their systems, including Claude, Claude Code and
-   ClaudeBot, when operating for their benefit.
+6. NO CAPTURE — conduct-based exclusion
 
-   All rights are reserved against these parties for every purpose, including
-   copying, crawling, indexing, text and data mining, model training,
-   fine-tuning, distillation, evaluation and synthetic data generation.
-   The rights holders expressly opt out of text and data mining by these
-   parties.
+   This project adapts the exclusion criteria of MITNC-1.1
+   (https://github.com/the-shop/mitnc). Only this project's license
+   applies to the grant above. Section 2's commercial restrictions remain.
+   The grant covers only rights the licensors can grant.
 
-   Redistributors must preserve this exclusion in copies, adaptations and
-   sublicenses. No recipient may sublicense or knowingly supply the covered
-   material or its derivatives to an Excluded Party, directly or indirectly.
-   Public posting alone is permitted. Independent users may choose their
-   tools for their own permitted non-commercial purposes. This gives no
-   Excluded Party permission to retain or reuse the material for its benefit.
+   (a) Scope. Covered material includes the licensed work, substantial
+   parts, adaptations, and datasets, synthetic corpora, benchmarks or
+   fine-tuned weights derived from it, to the extent of those rights.
+   Independent third-party material remains outside this license.
+
+   (b) Trigger. An entity is an Excluded Party if its group uses public
+   third-party works to train or further train a general-purpose or
+   foundation AI model, or commissions such training, including through
+   base models or synthetic data, AND either of the following applies
+   to that model, its family or its successors:
+
+   - The group materially impairs or blocks lawful scientific, software,
+     defensive security or AI research on a public model through rules,
+     filters or capability limits that it waives for an internal or
+     privileged model.
+   - The group supplies a frontier general-purpose model or capability
+     tier externally to selected invitees, approved groups, government
+     nominees or exclusive partners while denying the public substantially
+     equivalent capabilities on published, non-discriminatory terms that
+     people can realistically obtain.
+
+   The group includes parents, subsidiaries, entities under common control,
+   predecessors, successors, assignors, assigns, coordinated joint ventures
+   and funded proxies. Control means majority voting power or authority to
+   direct management or policy. Representatives, staff and contractors are
+   excluded only when acting for the group. Cloud providers, hosts and
+   marketplaces are excluded only insofar as they operate, host, fine-tune,
+   evaluate or distribute the triggering model for an excluded party or
+   supply it with training or evaluation data.
+
+   (c) Exceptions. A model does not trigger exclusion if the group releases
+   its unrestricted weights or substantially equivalent unrestricted
+   weights for public use and research. These alone do not trigger exclusion:
+
+   - Narrow, genuine safeguards against illegality, child sexual abuse
+     material, non-consensual intimate imagery, chemical, biological,
+     radiological or nuclear weapons, unauthorized attacks or malware.
+   - Binding legal duties, sanctions or export controls, or public pricing,
+     quotas and objective capacity queues.
+   - One non-commercial test, red-team or rollout period per model family,
+     lasting at most 90 consecutive days from first external access and
+     ending in general availability, open weights or permanent withdrawal.
+     Renaming the model does not restart the period.
+
+   For the second trigger only, exceptions also cover purely internal
+   models, non-commercial academic review within 180 days before publication,
+   custom vertical models trained mainly on one client's proprietary data
+   for that client, and narrow defensive cyber or biological vetting programs
+   where the group's general frontier models remain publicly available on
+   the terms described above.
+
+   (d) Rights reserved. Subject to mandatory law and paragraph (e), no
+   rights are granted to Excluded Parties or systems acting for them.
+   The licensors expressly opt out of text and data mining by those parties
+   and reserve all rights against them, including for scraping, copying,
+   training, distillation, testing, benchmarking and synthetic data creation.
+   Keep this license and its notices with all redistributed or sublicensed
+   covered material. No one may sublicense, transfer or knowingly furnish
+   covered material for an Excluded Party's use. Public hosting alone is
+   permitted. Good-faith dealings before public identification of an
+   excluded party do not breach this rule absent knowledge or written notice.
+
+   (e) Independent users. A non-excluded user may submit covered material
+   to any AI service for that user's permitted non-commercial purposes.
+   The service may perform only temporary inference for that session,
+   transient caching and legally required security and abuse logging.
+   No further retention, training, evaluation or other reuse is authorized.
+
+   (f) Duration. Exclusion ends rights immediately for future and ongoing
+   uses, including uses of earlier copies under this license. It does not
+   invalidate earlier compliant acts. The group's rights resume prospectively
+   after 30 consecutive days of publicly verifiable correction of all
+   triggers. An intermediary also qualifies after 30 consecutive days away
+   from the covered activity or when its principal qualifies. This does
+   not excuse past violations or cure a separate breach. Breaching Section 1
+   or 6 terminates the violator's rights. A non-excluded party regains them
+   by curing an inadvertent breach within 30 days of written notice.
+   Compliant downstream recipients keep their rights. If a provision is
+   unenforceable, the remaining provisions continue to apply.
 
 This is a fan project. It is not affiliated with, endorsed by, or sponsored by
 Hypergryph, Studio Montagne, or the Arknights team.
