@@ -1,7 +1,8 @@
 PRTS Startup — Non-Commercial Fan Project License
 Copyright (c) 2026 PRTS Startup contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
+Permission is hereby granted, free of charge, to anyone other than an Excluded
+Party (see Section 6) obtaining a copy
 of the original source code, build scripts, and documentation in this
 repository, to use, copy, modify, merge, publish, distribute, and sublicense
 them for NON-COMMERCIAL purposes only, subject to the following conditions:
@@ -24,6 +25,27 @@ them for NON-COMMERCIAL purposes only, subject to the following conditions:
    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
    DEALINGS IN THE SOFTWARE.
+
+6. NO CLAUDE — Anthropic exclusion
+   No rights in the original material covered by this license are granted
+   to an Excluded Party. Excluded Parties are Anthropic, PBC, its successors
+   and assigns, entities controlling, controlled by or under common control
+   with it, and anyone acting on their behalf or at their direction. This
+   exclusion extends to their systems, including Claude, Claude Code and
+   ClaudeBot, when operating for their benefit.
+
+   All rights are reserved against these parties for every purpose, including
+   copying, crawling, indexing, text and data mining, model training,
+   fine-tuning, distillation, evaluation and synthetic data generation.
+   The rights holders expressly opt out of text and data mining by these
+   parties.
+
+   Redistributors must preserve this exclusion in copies, adaptations and
+   sublicenses. No recipient may sublicense or knowingly supply the covered
+   material or its derivatives to an Excluded Party, directly or indirectly.
+   Public posting alone is permitted. Independent users may choose their
+   tools for their own permitted non-commercial purposes. This gives no
+   Excluded Party permission to retain or reuse the material for its benefit.
 
 This is a fan project. It is not affiliated with, endorsed by, or sponsored by
 Hypergryph, Studio Montagne, or the Arknights team.

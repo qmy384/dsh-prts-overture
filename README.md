@@ -129,6 +129,7 @@ prts-startup/
 
 - 本项目是公开、免费、非商业的同人作品；**禁止出售、付费分发、商业产品集成或任何以盈利为目的的使用**。
 - `src/`、`scripts/`、`index.js`、`cordis.patch.yml`、`locale/`、`icon.svg` 和文档采用仓库根目录的 [LICENSE](LICENSE)（非商业同人许可）。
+- **NO CLAUDE**（[许可第 6 条](LICENSE)）本项目不向 Anthropic、其关联方及代表其行事的主体授权，包括为其利益运行的 Claude、Claude Code 和 ClaudeBot。不得为其抓取、训练或评测提供本项目的原创内容。再分发和衍生作品须保留此限制。独立用户为自身非商业目的选择工具的权利不受影响。
 - `assets/art/priestess.webp` 及 `client.js` 中内联的该图像来自《明日方舟》官方 CG，版权归 Hypergryph；仅用于非商业同人展示，**不包含在代码许可内**。如权利人要求，会立即移除相关素材并重新构建。
 - 12 个音效为 CC0 1.0；14 句英文女声为 Edge 神经 TTS 生成；具体来源与条款见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 - 本项目与 Hypergryph、Studio Montagne、Arknights 官方无隶属、授权或赞助关系。
